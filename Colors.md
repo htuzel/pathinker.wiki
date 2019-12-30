@@ -1,0 +1,6 @@
+# Main Colors
+#F2F2F2 
+#BFBFBF
+#737373
+#404040
+#0D0D0D
